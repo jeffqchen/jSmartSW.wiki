@@ -29,7 +29,7 @@ gSCARTsw Controls
 
 # Nintendo Switch Style Controllers
 
-<img src="https://github.com/user-attachments/assets/f690ffd9-5657-4611-aee8-3dfb19c62a88" width=800>
+<img src="https://github.com/user-attachments/assets/046f432d-e512-43b7-ba8a-5b77468d039e" width=800>
 
 ## Normal Mode
 
