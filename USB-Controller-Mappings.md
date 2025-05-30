@@ -31,7 +31,6 @@ gSCARTsw Controls
 
 <img src="https://github.com/user-attachments/assets/f690ffd9-5657-4611-aee8-3dfb19c62a88" width=800>
 
-
 ## Normal Mode
 
 RT4K Controls
@@ -54,3 +53,28 @@ gSCARTsw Controls
 - <img src="https://github.com/user-attachments/assets/51362260-f543-4d08-ad6a-a65559a95161" height=24>: Confirm choice
 - <img src="https://github.com/user-attachments/assets/f410cd54-026d-4811-83fb-038559433c1c" height=24>: Quit customization without change
 - <img src="https://github.com/user-attachments/assets/95245903-f1b7-40c4-9390-558ad57a54d3" height=24>: Remove customization from input
+
+# Sega Style Controllers
+
+<img src="https://github.com/user-attachments/assets/3488367e-612e-4fcc-8b5c-33dccf349c20" width=800>
+
+## Normal Mode
+
+RT4K Controls
+- <img src="https://github.com/user-attachments/assets/57650966-7f88-49de-8fc2-136f13edd644" height=24>: RT4K menu navigation
+- <img src="https://github.com/user-attachments/assets/498ea663-c24b-491f-8afd-cf9bc016bbbf" height=24> / <img src="https://github.com/user-attachments/assets/3d5377fe-edca-4879-a074-841825e0dbcf" height=24>: Cycle through RT4K quick function pages (INPUT / OUT / SCL / SFX / ADC / PROF)
+- <img src="https://github.com/user-attachments/assets/bd150429-f31f-4f84-9e0c-65f690df6077" height=24>: Enter
+- <img src="https://github.com/user-attachments/assets/2acd460e-926a-4c88-8698-5e5c3d05b7a0" height=24>: Back
+- <img src="https://github.com/user-attachments/assets/0915015d-272c-49b3-98e6-0476defdafba" height=24>: Menu / Hold: Turn on RT4K
+
+gSCARTsw Controls
+- <img src="https://github.com/user-attachments/assets/933570e2-53fd-4d87-8580-87d2c951dda6" width=48> / <img src="https://github.com/user-attachments/assets/72b9703d-f753-4edc-898f-9d0184b0569a" width=48>(<img src="https://github.com/user-attachments/assets/b8fd05c8-ea71-4edf-926b-489cb2bbaf56" width=48>): Cycle selected input
+- <img src="https://github.com/user-attachments/assets/190eafe0-b3a2-4967-9153-c17046ed4f1f" height=24>: Auto Mode
+
+## Icon Customization Mode
+
+- <img src="https://github.com/user-attachments/assets/57650966-7f88-49de-8fc2-136f13edd644" height=24> Up / Down: Change category
+- <img src="https://github.com/user-attachments/assets/57650966-7f88-49de-8fc2-136f13edd644" height=24> Left / Right: Change icon
+- <img src="https://github.com/user-attachments/assets/bd150429-f31f-4f84-9e0c-65f690df6077" height=24>: Confirm choice
+- <img src="https://github.com/user-attachments/assets/2acd460e-926a-4c88-8698-5e5c3d05b7a0" height=24>: Quit customization without change
+- <img src="https://github.com/user-attachments/assets/190eafe0-b3a2-4967-9153-c17046ed4f1f" height=24>: Remove customization from input
