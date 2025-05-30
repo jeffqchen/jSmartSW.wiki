@@ -21,11 +21,8 @@ gSCARTsw Controls
 
 ## Icon Customization Mode
 
-
-
-
 - <img src="https://github.com/user-attachments/assets/75a7e0fd-c917-42a9-9adb-84996791ea0a" height=24> / <img src="https://github.com/user-attachments/assets/fb1395dc-2af4-47e0-bae1-a8c69e914419" height=24>: Change category
 - <img src="https://github.com/user-attachments/assets/e47ddde4-6d36-4549-bf2f-3ab3bea01eb5" height=24> / <img src="https://github.com/user-attachments/assets/1ec58708-a1fc-487a-b8f3-4994ce463bd6" height=24>: Change icon
-- <img src="https://github.com/user-attachments/assets/1ffdf987-cbdf-41ab-8e82-8468d44b3262" height=24>: Confirm
-- <img src="https://github.com/user-attachments/assets/f431687b-699b-43f8-91be-a8e16a19f9ff" height=24>: Cancel
-- <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Remove customization
+- <img src="https://github.com/user-attachments/assets/1ffdf987-cbdf-41ab-8e82-8468d44b3262" height=24>: Confirm choice
+- <img src="https://github.com/user-attachments/assets/f431687b-699b-43f8-91be-a8e16a19f9ff" height=24>: Quit customization without change
+- <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Remove customization from input
