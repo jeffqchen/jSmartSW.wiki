@@ -9,8 +9,8 @@ RT4K Controls
 - <img src="https://github.com/user-attachments/assets/d780675c-d97a-40bb-bfc8-709cad682100" height=24> / <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Cycles through RT4K quick function pages (INPUT / OUT / SCL / SFX / ADC / PROF)
 - <img src="https://github.com/user-attachments/assets/1ffdf987-cbdf-41ab-8e82-8468d44b3262" height=24>: Enter
 - <img src="https://github.com/user-attachments/assets/f431687b-699b-43f8-91be-a8e16a19f9ff" height=24>: Back
-- Share <img src="https://github.com/user-attachments/assets/ccd6bd25-c593-4bf6-bb48-344a1e74a8d7" height=24> / <img src="https://github.com/user-attachments/assets/f3d6b340-928b-4e9d-9a5e-f3560e87a0d3" height=24>: Diag
 - Option <img src="https://github.com/user-attachments/assets/ccd6bd25-c593-4bf6-bb48-344a1e74a8d7" height=24> / <img src="https://github.com/user-attachments/assets/4814b9e3-bd55-4bef-9213-d932456ef155" height=24>: Menu
+- Share <img src="https://github.com/user-attachments/assets/ccd6bd25-c593-4bf6-bb48-344a1e74a8d7" height=24> / <img src="https://github.com/user-attachments/assets/f3d6b340-928b-4e9d-9a5e-f3560e87a0d3" height=24>: Diag
 - <img src="https://github.com/user-attachments/assets/aa58d176-9bbd-4b91-9c9a-429297828ba8" height=24> (if present): Hold to turn on RT4K
 - <img src="https://github.com/user-attachments/assets/e4604597-6ddc-42e3-ac24-b0f9ad37eea6" height=24> Touch Pad Click (if present): Profile picker
 
