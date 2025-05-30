@@ -6,7 +6,7 @@
 
 RT4K Controls
 - <img src="https://github.com/user-attachments/assets/3cd929d3-afbd-4fea-a838-68b5ee5b4cb6" height=24>: RT4K menu navigation
-- <img src="https://github.com/user-attachments/assets/d780675c-d97a-40bb-bfc8-709cad682100" height=24> / <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Cycles through RT4K quick function pages (INPUT / OUT / SCL / SFX / ADC / PROF)
+- <img src="https://github.com/user-attachments/assets/d780675c-d97a-40bb-bfc8-709cad682100" height=24> / <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Cycle through RT4K quick function pages (INPUT / OUT / SCL / SFX / ADC / PROF)
 - <img src="https://github.com/user-attachments/assets/1ffdf987-cbdf-41ab-8e82-8468d44b3262" height=24>: Enter
 - <img src="https://github.com/user-attachments/assets/f431687b-699b-43f8-91be-a8e16a19f9ff" height=24>: Back
 - Option <img src="https://github.com/user-attachments/assets/ccd6bd25-c593-4bf6-bb48-344a1e74a8d7" height=24> / <img src="https://github.com/user-attachments/assets/4814b9e3-bd55-4bef-9213-d932456ef155" height=24>: Menu
@@ -26,3 +26,31 @@ gSCARTsw Controls
 - <img src="https://github.com/user-attachments/assets/1ffdf987-cbdf-41ab-8e82-8468d44b3262" height=24>: Confirm choice
 - <img src="https://github.com/user-attachments/assets/f431687b-699b-43f8-91be-a8e16a19f9ff" height=24>: Quit customization without change
 - <img src="https://github.com/user-attachments/assets/e1f8f5ff-4ea9-47b2-99ab-eeab18cc08ff" height=24>: Remove customization from input
+
+# Nintendo Switch Style Controllers
+
+<img src="https://github.com/user-attachments/assets/f690ffd9-5657-4611-aee8-3dfb19c62a88" width=800>
+
+
+## Normal Mode
+
+RT4K Controls
+- <img src="https://github.com/user-attachments/assets/ab05e576-2668-47e7-8f9b-edeb91f67ec2" height=24> <img src="https://github.com/user-attachments/assets/095eb0db-c6f8-4206-8c63-6632e34dc7a7" height=24> <img src="https://github.com/user-attachments/assets/1ed96f92-32e8-4c5d-9fc9-ce019f04d008" height=24> <img src="https://github.com/user-attachments/assets/c44b1561-e2dd-46ab-97de-d7473b8f454c" height=24> / Left <img src="https://github.com/user-attachments/assets/73751fc7-5e56-411d-b37d-2aaafc02d2f2" height=24>: RT4K menu navigation
+- <img src="https://github.com/user-attachments/assets/95245903-f1b7-40c4-9390-558ad57a54d3" height=24> / <img src="https://github.com/user-attachments/assets/d85e5f32-254d-4c43-a7de-5b518f2ba4c6" height=24>: Cycle through RT4K quick function pages (INPUT / OUT / SCL / SFX / ADC / PROF)
+- <img src="https://github.com/user-attachments/assets/51362260-f543-4d08-ad6a-a65559a95161" height=24>: Enter
+- <img src="https://github.com/user-attachments/assets/f410cd54-026d-4811-83fb-038559433c1c" height=24>: Back
+- <img src="https://github.com/user-attachments/assets/05803bd0-dd83-4a7e-ab44-c0442b689904" height=24>: Menu / Hold: Turn on RT4K
+- <img src="https://github.com/user-attachments/assets/ad1cc075-516e-450e-8c91-14f16e9f0c67" height=24>: Diag
+
+gSCARTsw Controls
+- <img src="https://github.com/user-attachments/assets/ac0f9b6b-3d1c-47ae-96d8-2585bdf058fe" width=48> / <img src="https://github.com/user-attachments/assets/6a1d488d-2a9b-4d33-a258-13ea08fd20b1" width=48> / <img src="https://github.com/user-attachments/assets/c5319a91-7fd1-44e4-80f7-89ff9608edb4" width=24> / <img src="https://github.com/user-attachments/assets/0e11013a-11fc-4b46-b093-e2e791df5064" width=24>: Cycle selected input
+- Left <img src="https://github.com/user-attachments/assets/73751fc7-5e56-411d-b37d-2aaafc02d2f2" height=24>: Auto Mode
+- Right <img src="https://github.com/user-attachments/assets/73751fc7-5e56-411d-b37d-2aaafc02d2f2" height=24>: Customize icon of current input
+
+## Icon Customization Mode
+
+- <img src="https://github.com/user-attachments/assets/ab05e576-2668-47e7-8f9b-edeb91f67ec2" height=24> / <img src="https://github.com/user-attachments/assets/095eb0db-c6f8-4206-8c63-6632e34dc7a7" height=24>: Change category
+- <img src="https://github.com/user-attachments/assets/1ed96f92-32e8-4c5d-9fc9-ce019f04d008" height=24> / <img src="https://github.com/user-attachments/assets/c44b1561-e2dd-46ab-97de-d7473b8f454c" height=24>: Change icon
+- <img src="https://github.com/user-attachments/assets/51362260-f543-4d08-ad6a-a65559a95161" height=24>: Confirm choice
+- <img src="https://github.com/user-attachments/assets/f410cd54-026d-4811-83fb-038559433c1c" height=24>: Quit customization without change
+- <img src="https://github.com/user-attachments/assets/95245903-f1b7-40c4-9390-558ad57a54d3" height=24>: Remove customization from input
