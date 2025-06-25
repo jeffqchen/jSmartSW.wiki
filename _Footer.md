@@ -6,5 +6,5 @@ Mike Chi - https://www.retrotink.com
 
 ***
 
-Support Me on Ko-Fi
+# Support Me on Ko-Fi
 - [Ko-Fi Page](https://ko-fi.com/designerjeffchen)
