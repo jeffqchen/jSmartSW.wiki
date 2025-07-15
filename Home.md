@@ -14,8 +14,6 @@ Work with RetroTink 4K:
 - Control RetroTink 4K with various USB controllers, or even a keyboard/mouse.
 - Power RetroTink 4K via USB-C.
 
-Please refer to the project Wiki pages for more detailed information.
-
 # Related Projects
 
 - [jSmartSW Firmware](../../jsmartsw_fw) - The software that runs inside the board
